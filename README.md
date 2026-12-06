@@ -49,7 +49,29 @@ Forecast = linear trend + seasonal factors + 3.5% monthly growth + 5% noise, wit
 
 * 📊 Dashboard: [Warehouse Forecast & Variance Analytics](https://dbc-875ac339-91d1.cloud.databricks.com/dashboards/01f1cb2943e01f19bb4fa970dab3161f)
 * 🗄️ Tables: `workspace.default.warehouse_forecast_monthly`, `warehouse_variance_analysis`, `warehouse_category_forecast`, `warehouse_inventory_forecast`, `warehouse_kpi_summary`, `warehouse_comparison`
-* ℹ️ The dashboard definition (`Warehouse Forecast & Variance Analytics.lvdash.json`) is tracked in this repository at the root.
+* ℹ️ The dashboard definition (`Warehouse Forecast & Variance Analytics.lvdash.json`) is tracked in this repository at the root, with page images in `images/`.
+
+## Dashboard Screenshots
+
+Rendered from the live Unity Catalog tables behind the dashboard (`images/`):
+
+### Page 1 — Executive Summary
+
+![Executive Summary](images/executive_summary.png)
+
+### Page 2 — Forecast Analysis
+
+![Forecast Analysis](images/forecast_analysis.png)
+
+### Page 3 — Variance Analysis
+
+![Variance Analysis](images/variance_analysis.png)
+
+### Page 4 — Inventory Operations
+
+![Inventory Operations](images/inventory_operations.png)
+
+> Note: these images are programmatic re-renders of the dashboard's widgets from the live `warehouse_*` tables (same aggregations, chart types and layout), not pixel-level UI captures — the interactive dashboard itself is linked under Databricks Assets.
 
 ## Skills Demonstrated
 
