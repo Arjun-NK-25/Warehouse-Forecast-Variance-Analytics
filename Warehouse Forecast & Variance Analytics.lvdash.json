@@ -1,0 +1,2254 @@
+{
+  "datasets": [
+    {
+      "name": "comparison",
+      "displayName": "Warehouse Comparison",
+      "config": {
+        "version": "1.1",
+        "source": "workspace.default.warehouse_comparison",
+        "dimensions": [
+          {
+            "name": "warehouse",
+            "expr": "warehouse"
+          }
+        ],
+        "measures": [
+          {
+            "name": "revenue",
+            "expr": "SUM(revenue)"
+          },
+          {
+            "name": "gross_profit",
+            "expr": "SUM(gross_profit)"
+          },
+          {
+            "name": "order_count",
+            "expr": "SUM(order_count)"
+          },
+          {
+            "name": "return_count",
+            "expr": "SUM(return_count)"
+          },
+          {
+            "name": "active_skus",
+            "expr": "SUM(active_skus)"
+          },
+          {
+            "name": "unique_customers",
+            "expr": "SUM(unique_customers)"
+          },
+          {
+            "name": "total_shipping_cost",
+            "expr": "SUM(total_shipping_cost)"
+          },
+          {
+            "name": "total_return_loss",
+            "expr": "SUM(total_return_loss)"
+          },
+          {
+            "name": "avg_margin",
+            "expr": "AVG(avg_margin)"
+          },
+          {
+            "name": "return_rate",
+            "expr": "AVG(return_rate)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "kpi_summary",
+      "displayName": "Warehouse KPI Summary",
+      "config": {
+        "version": "1.1",
+        "source": "workspace.default.warehouse_kpi_summary",
+        "dimensions": [
+          {
+            "name": "kpi_name",
+            "expr": "kpi_name"
+          },
+          {
+            "name": "kpi_format",
+            "expr": "kpi_format"
+          },
+          {
+            "name": "kpi_category",
+            "expr": "kpi_category"
+          }
+        ],
+        "measures": [
+          {
+            "name": "kpi_value",
+            "expr": "SUM(kpi_value)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "forecast_monthly",
+      "displayName": "Warehouse Forecast Monthly",
+      "config": {
+        "version": "1.1",
+        "source": "workspace.default.warehouse_forecast_monthly",
+        "dimensions": [
+          {
+            "name": "warehouse",
+            "expr": "warehouse"
+          },
+          {
+            "name": "month_start",
+            "expr": "CAST(month_start AS DATE)"
+          },
+          {
+            "name": "data_type",
+            "expr": "data_type"
+          },
+          {
+            "name": "month_key",
+            "expr": "month_key"
+          },
+          {
+            "name": "year",
+            "expr": "year"
+          },
+          {
+            "name": "month",
+            "expr": "month"
+          }
+        ],
+        "measures": [
+          {
+            "name": "revenue",
+            "expr": "SUM(revenue)"
+          },
+          {
+            "name": "cogs",
+            "expr": "SUM(cogs)"
+          },
+          {
+            "name": "gross_profit",
+            "expr": "SUM(gross_profit)"
+          },
+          {
+            "name": "net_revenue",
+            "expr": "SUM(net_revenue)"
+          },
+          {
+            "name": "order_count",
+            "expr": "SUM(order_count)"
+          },
+          {
+            "name": "return_count",
+            "expr": "SUM(return_count)"
+          },
+          {
+            "name": "revenue_lower",
+            "expr": "SUM(revenue_lower)"
+          },
+          {
+            "name": "revenue_upper",
+            "expr": "SUM(revenue_upper)"
+          },
+          {
+            "name": "gross_profit_lower",
+            "expr": "SUM(gross_profit_lower)"
+          },
+          {
+            "name": "gross_profit_upper",
+            "expr": "SUM(gross_profit_upper)"
+          },
+          {
+            "name": "net_revenue_lower",
+            "expr": "SUM(net_revenue_lower)"
+          },
+          {
+            "name": "net_revenue_upper",
+            "expr": "SUM(net_revenue_upper)"
+          },
+          {
+            "name": "total_shipping_cost",
+            "expr": "SUM(total_shipping_cost)"
+          },
+          {
+            "name": "total_refunds",
+            "expr": "SUM(total_refunds)"
+          },
+          {
+            "name": "total_return_loss",
+            "expr": "SUM(total_return_loss)"
+          },
+          {
+            "name": "active_skus",
+            "expr": "SUM(active_skus)"
+          },
+          {
+            "name": "unique_customers",
+            "expr": "SUM(unique_customers)"
+          },
+          {
+            "name": "return_rate",
+            "expr": "AVG(return_rate)"
+          },
+          {
+            "name": "avg_margin",
+            "expr": "AVG(avg_margin)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "variance_analysis",
+      "displayName": "Warehouse Variance Analysis",
+      "config": {
+        "version": "1.1",
+        "source": "workspace.default.warehouse_variance_analysis",
+        "dimensions": [
+          {
+            "name": "warehouse",
+            "expr": "warehouse"
+          },
+          {
+            "name": "month_start",
+            "expr": "CAST(month_start AS DATE)"
+          },
+          {
+            "name": "month_key",
+            "expr": "month_key"
+          },
+          {
+            "name": "year",
+            "expr": "year"
+          },
+          {
+            "name": "month",
+            "expr": "month"
+          },
+          {
+            "name": "data_type",
+            "expr": "data_type"
+          },
+          {
+            "name": "variance_status",
+            "expr": "variance_status"
+          }
+        ],
+        "measures": [
+          {
+            "name": "budget_revenue",
+            "expr": "SUM(budget_revenue)"
+          },
+          {
+            "name": "budget_cogs",
+            "expr": "SUM(budget_cogs)"
+          },
+          {
+            "name": "budget_gross_profit",
+            "expr": "SUM(budget_gross_profit)"
+          },
+          {
+            "name": "budget_orders",
+            "expr": "SUM(budget_orders)"
+          },
+          {
+            "name": "actual_revenue",
+            "expr": "SUM(actual_revenue)"
+          },
+          {
+            "name": "actual_cogs",
+            "expr": "SUM(actual_cogs)"
+          },
+          {
+            "name": "actual_gross_profit",
+            "expr": "SUM(actual_gross_profit)"
+          },
+          {
+            "name": "actual_orders",
+            "expr": "SUM(actual_orders)"
+          },
+          {
+            "name": "revenue_variance",
+            "expr": "SUM(revenue_variance)"
+          },
+          {
+            "name": "revenue_variance_pct",
+            "expr": "AVG(revenue_variance_pct)"
+          },
+          {
+            "name": "gross_profit_variance",
+            "expr": "SUM(gross_profit_variance)"
+          },
+          {
+            "name": "gross_profit_variance_pct",
+            "expr": "AVG(gross_profit_variance_pct)"
+          },
+          {
+            "name": "orders_variance",
+            "expr": "SUM(orders_variance)"
+          },
+          {
+            "name": "orders_variance_pct",
+            "expr": "AVG(orders_variance_pct)"
+          },
+          {
+            "name": "returns_variance",
+            "expr": "SUM(returns_variance)"
+          },
+          {
+            "name": "customers_variance",
+            "expr": "SUM(customers_variance)"
+          },
+          {
+            "name": "margin_variance",
+            "expr": "AVG(margin_variance)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "category_forecast",
+      "displayName": "Warehouse Category Forecast",
+      "config": {
+        "version": "1.1",
+        "source": "workspace.default.warehouse_category_forecast",
+        "dimensions": [
+          {
+            "name": "warehouse",
+            "expr": "warehouse"
+          },
+          {
+            "name": "category",
+            "expr": "category"
+          },
+          {
+            "name": "month_start",
+            "expr": "CAST(month_start AS DATE)"
+          },
+          {
+            "name": "data_type",
+            "expr": "data_type"
+          },
+          {
+            "name": "month_key",
+            "expr": "month_key"
+          },
+          {
+            "name": "year",
+            "expr": "year"
+          },
+          {
+            "name": "month",
+            "expr": "month"
+          }
+        ],
+        "measures": [
+          {
+            "name": "revenue",
+            "expr": "SUM(revenue)"
+          },
+          {
+            "name": "cogs",
+            "expr": "SUM(cogs)"
+          },
+          {
+            "name": "gross_profit",
+            "expr": "SUM(gross_profit)"
+          },
+          {
+            "name": "net_revenue",
+            "expr": "SUM(net_revenue)"
+          },
+          {
+            "name": "order_count",
+            "expr": "SUM(order_count)"
+          },
+          {
+            "name": "return_count",
+            "expr": "SUM(return_count)"
+          },
+          {
+            "name": "active_skus",
+            "expr": "SUM(active_skus)"
+          },
+          {
+            "name": "unique_customers",
+            "expr": "SUM(unique_customers)"
+          },
+          {
+            "name": "total_shipping_cost",
+            "expr": "SUM(total_shipping_cost)"
+          },
+          {
+            "name": "return_rate",
+            "expr": "AVG(return_rate)"
+          },
+          {
+            "name": "avg_margin",
+            "expr": "AVG(avg_margin)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "inventory_forecast",
+      "displayName": "Warehouse Inventory Forecast",
+      "config": {
+        "version": "1.1",
+        "source": "workspace.default.warehouse_inventory_forecast",
+        "dimensions": [
+          {
+            "name": "warehouse",
+            "expr": "warehouse"
+          },
+          {
+            "name": "category",
+            "expr": "category"
+          },
+          {
+            "name": "material_id",
+            "expr": "material_id"
+          },
+          {
+            "name": "material_name",
+            "expr": "material_name"
+          },
+          {
+            "name": "stock_status",
+            "expr": "stock_status"
+          },
+          {
+            "name": "stock_out_date",
+            "expr": "stock_out_date"
+          },
+          {
+            "name": "reorder_urgency",
+            "expr": "reorder_urgency"
+          }
+        ],
+        "measures": [
+          {
+            "name": "opening_stock",
+            "expr": "SUM(opening_stock)"
+          },
+          {
+            "name": "current_stock",
+            "expr": "SUM(current_stock)"
+          },
+          {
+            "name": "monthly_consumption",
+            "expr": "SUM(monthly_consumption)"
+          },
+          {
+            "name": "days_of_inventory",
+            "expr": "AVG(days_of_inventory)"
+          },
+          {
+            "name": "reorder_qty",
+            "expr": "SUM(reorder_qty)"
+          },
+          {
+            "name": "projected_stock_30d",
+            "expr": "SUM(projected_stock_30d)"
+          },
+          {
+            "name": "projected_stock_60d",
+            "expr": "SUM(projected_stock_60d)"
+          },
+          {
+            "name": "projected_stock_90d",
+            "expr": "SUM(projected_stock_90d)"
+          },
+          {
+            "name": "inventory_value",
+            "expr": "SUM(inventory_value)"
+          },
+          {
+            "name": "annual_consumption_projection",
+            "expr": "SUM(annual_consumption_projection)"
+          },
+          {
+            "name": "stock_coverage_months",
+            "expr": "AVG(stock_coverage_months)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "top_items_low_inventory",
+      "displayName": "Top Items - Lowest Days of Inventory",
+      "config": {
+        "version": "1.1",
+        "source": "SELECT * FROM workspace.default.warehouse_inventory_forecast ORDER BY days_of_inventory ASC LIMIT 20\n",
+        "dimensions": [
+          {
+            "name": "warehouse",
+            "expr": "warehouse"
+          },
+          {
+            "name": "category",
+            "expr": "category"
+          },
+          {
+            "name": "material_id",
+            "expr": "material_id"
+          },
+          {
+            "name": "material_name",
+            "expr": "material_name"
+          },
+          {
+            "name": "stock_status",
+            "expr": "stock_status"
+          },
+          {
+            "name": "stock_out_date",
+            "expr": "stock_out_date"
+          },
+          {
+            "name": "reorder_urgency",
+            "expr": "reorder_urgency"
+          }
+        ],
+        "measures": [
+          {
+            "name": "current_stock",
+            "expr": "SUM(current_stock)"
+          },
+          {
+            "name": "days_of_inventory",
+            "expr": "AVG(days_of_inventory)"
+          },
+          {
+            "name": "projected_stock_30d",
+            "expr": "SUM(projected_stock_30d)"
+          },
+          {
+            "name": "projected_stock_60d",
+            "expr": "SUM(projected_stock_60d)"
+          },
+          {
+            "name": "projected_stock_90d",
+            "expr": "SUM(projected_stock_90d)"
+          },
+          {
+            "name": "inventory_value",
+            "expr": "SUM(inventory_value)"
+          }
+        ]
+      }
+    }
+  ],
+  "pages": [
+    {
+      "name": "b6b2b390",
+      "displayName": "Executive Summary",
+      "layout": [
+        {
+          "widget": {
+            "name": "warehouse_comparison_bar",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "comparison",
+                  "fields": [
+                    {
+                      "name": "warehouse",
+                      "expression": "`warehouse`"
+                    },
+                    {
+                      "name": "measure(revenue)",
+                      "expression": "MEASURE(`revenue`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Revenue by Warehouse"
+              },
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "warehouse",
+                  "displayName": "warehouse",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(revenue)",
+                  "displayName": "revenue",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "color": {
+                  "fieldName": "warehouse",
+                  "displayName": "warehouse",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 8,
+            "width": 6,
+            "height": 4
+          }
+        },
+        {
+          "widget": {
+            "name": "variance_status_pie",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "variance_analysis",
+                  "fields": [
+                    {
+                      "name": "count(warehouse)",
+                      "expression": "COUNT(`warehouse`)"
+                    },
+                    {
+                      "name": "variance_status",
+                      "expression": "`variance_status`"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Variance Status Distribution"
+              },
+              "version": 3,
+              "widgetType": "pie",
+              "encodings": {
+                "angle": {
+                  "fieldName": "count(warehouse)",
+                  "scale": {
+                    "type": "quantitative"
+                  },
+                  "displayName": "warehouse"
+                },
+                "color": {
+                  "fieldName": "variance_status",
+                  "displayName": "variance_status",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 6,
+            "y": 8,
+            "width": 6,
+            "height": 4
+          }
+        },
+        {
+          "widget": {
+            "name": "kpi_total_historical_revenue",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "kpi_summary",
+                  "fields": [
+                    {
+                      "name": "measure(kpi_value)",
+                      "expression": "MEASURE(`kpi_value`)"
+                    }
+                  ],
+                  "filters": [
+                    {
+                      "expression": "`kpi_name` = 'Total Historical Revenue'"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Total Historical Revenue"
+              },
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "measure(kpi_value)",
+                  "format": {
+                    "type": "number-currency",
+                    "currencyCode": "USD",
+                    "abbreviation": "compact",
+                    "decimalPlaces": {
+                      "type": "exact",
+                      "places": 1
+                    }
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 0,
+            "width": 4,
+            "height": 2
+          }
+        },
+        {
+          "widget": {
+            "name": "kpi_total_forecast_revenue",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "kpi_summary",
+                  "fields": [
+                    {
+                      "name": "measure(kpi_value)",
+                      "expression": "MEASURE(`kpi_value`)"
+                    }
+                  ],
+                  "filters": [
+                    {
+                      "expression": "`kpi_name` = 'Total Forecast Revenue'"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Total Forecast Revenue"
+              },
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "measure(kpi_value)",
+                  "format": {
+                    "type": "number-currency",
+                    "currencyCode": "USD",
+                    "abbreviation": "compact",
+                    "decimalPlaces": {
+                      "type": "exact",
+                      "places": 1
+                    }
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 4,
+            "y": 0,
+            "width": 4,
+            "height": 2
+          }
+        },
+        {
+          "widget": {
+            "name": "kpi_avg_margin",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "kpi_summary",
+                  "fields": [
+                    {
+                      "name": "measure(kpi_value)",
+                      "expression": "MEASURE(`kpi_value`)"
+                    }
+                  ],
+                  "filters": [
+                    {
+                      "expression": "`kpi_name` = 'Avg Historical Margin %'"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Avg Historical Margin %"
+              },
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "measure(kpi_value)",
+                  "format": {
+                    "type": "number-plain",
+                    "abbreviation": "none",
+                    "decimalPlaces": {
+                      "type": "exact",
+                      "places": 1
+                    }
+                  },
+                  "formatTemplate": "{{ @formatted }}%"
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 8,
+            "y": 0,
+            "width": 4,
+            "height": 2
+          }
+        },
+        {
+          "widget": {
+            "name": "kpi_revenue_variance",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "kpi_summary",
+                  "fields": [
+                    {
+                      "name": "measure(kpi_value)",
+                      "expression": "MEASURE(`kpi_value`)"
+                    }
+                  ],
+                  "filters": [
+                    {
+                      "expression": "`kpi_name` = 'Revenue Variance vs Budget'"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Revenue Variance vs Budget"
+              },
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "measure(kpi_value)",
+                  "format": {
+                    "type": "number-currency",
+                    "currencyCode": "USD",
+                    "abbreviation": "compact",
+                    "decimalPlaces": {
+                      "type": "exact",
+                      "places": 1
+                    }
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 2,
+            "width": 4,
+            "height": 2
+          }
+        },
+        {
+          "widget": {
+            "name": "kpi_active_warehouses",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "kpi_summary",
+                  "fields": [
+                    {
+                      "name": "measure(kpi_value)",
+                      "expression": "MEASURE(`kpi_value`)"
+                    }
+                  ],
+                  "filters": [
+                    {
+                      "expression": "`kpi_name` = 'Active Warehouses'"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Active Warehouses"
+              },
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "measure(kpi_value)",
+                  "format": {
+                    "type": "number-plain",
+                    "abbreviation": "none",
+                    "decimalPlaces": {
+                      "type": "exact",
+                      "places": 0
+                    }
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 4,
+            "y": 2,
+            "width": 4,
+            "height": 2
+          }
+        },
+        {
+          "widget": {
+            "name": "kpi_items_reorder",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "kpi_summary",
+                  "fields": [
+                    {
+                      "name": "measure(kpi_value)",
+                      "expression": "MEASURE(`kpi_value`)"
+                    }
+                  ],
+                  "filters": [
+                    {
+                      "expression": "`kpi_name` = 'Items Needing Reorder'"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Items Needing Reorder"
+              },
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "measure(kpi_value)",
+                  "format": {
+                    "type": "number-plain",
+                    "abbreviation": "compact",
+                    "decimalPlaces": {
+                      "type": "exact",
+                      "places": 1
+                    }
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 8,
+            "y": 2,
+            "width": 4,
+            "height": 2
+          }
+        },
+        {
+          "widget": {
+            "name": "revenue_gp_trend",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "forecast_monthly",
+                  "fields": [
+                    {
+                      "name": "month_start",
+                      "expression": "`month_start`"
+                    },
+                    {
+                      "name": "measure(revenue)",
+                      "expression": "MEASURE(`revenue`)"
+                    },
+                    {
+                      "name": "measure(gross_profit)",
+                      "expression": "MEASURE(`gross_profit`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Revenue & Gross Profit Trend"
+              },
+              "version": 3,
+              "mark": {
+                "lineShape": "smooth"
+              },
+              "widgetType": "line",
+              "encodings": {
+                "x": {
+                  "fieldName": "month_start",
+                  "scale": {
+                    "type": "temporal"
+                  }
+                },
+                "y": {
+                  "fields": [
+                    {
+                      "fieldName": "measure(revenue)",
+                      "displayName": "Revenue"
+                    },
+                    {
+                      "fieldName": "measure(gross_profit)",
+                      "displayName": "Gross Profit"
+                    }
+                  ],
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 4,
+            "width": 12,
+            "height": 4
+          }
+        }
+      ],
+      "pageType": "PAGE_TYPE_CANVAS",
+      "layoutVersion": "GRID_V1"
+    },
+    {
+      "name": "forecast_analysis",
+      "displayName": "Forecast Analysis",
+      "layout": [
+        {
+          "widget": {
+            "name": "warehouse_forecast_comparison",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "forecast_monthly",
+                  "fields": [
+                    {
+                      "name": "warehouse",
+                      "expression": "`warehouse`"
+                    },
+                    {
+                      "name": "monthly(month_start)",
+                      "expression": "DATE_TRUNC(\"MONTH\", `month_start`)"
+                    },
+                    {
+                      "name": "measure(revenue)",
+                      "expression": "MEASURE(`revenue`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Revenue Forecast by Warehouse"
+              },
+              "version": 3,
+              "widgetType": "line",
+              "encodings": {
+                "x": {
+                  "fieldName": "monthly(month_start)",
+                  "displayName": "Month",
+                  "scale": {
+                    "type": "temporal"
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(revenue)",
+                  "displayName": "revenue",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "color": {
+                  "fieldName": "warehouse",
+                  "displayName": "warehouse",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 12,
+            "width": 12,
+            "height": 4
+          }
+        },
+        {
+          "widget": {
+            "name": "category_revenue_forecast",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "category_forecast",
+                  "fields": [
+                    {
+                      "name": "category",
+                      "expression": "`category`"
+                    },
+                    {
+                      "name": "month_start",
+                      "expression": "`month_start`"
+                    },
+                    {
+                      "name": "measure(revenue)",
+                      "expression": "MEASURE(`revenue`)"
+                    }
+                  ],
+                  "filters": [
+                    {
+                      "expression": "`data_type` = 'Forecast'"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Category Revenue Forecast"
+              },
+              "version": 3,
+              "mark": {
+                "layout": "stack"
+              },
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "month_start",
+                  "scale": {
+                    "type": "temporal"
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(revenue)",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "color": {
+                  "fieldName": "category",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 8,
+            "width": 6,
+            "height": 4
+          }
+        },
+        {
+          "widget": {
+            "name": "orders_returns_trend",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "forecast_monthly",
+                  "fields": [
+                    {
+                      "name": "month_start",
+                      "expression": "`month_start`"
+                    },
+                    {
+                      "name": "measure(order_count)",
+                      "expression": "MEASURE(`order_count`)"
+                    },
+                    {
+                      "name": "measure(return_count)",
+                      "expression": "MEASURE(`return_count`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Orders vs Returns Trend"
+              },
+              "version": 3,
+              "widgetType": "line",
+              "encodings": {
+                "x": {
+                  "fieldName": "month_start",
+                  "scale": {
+                    "type": "temporal"
+                  }
+                },
+                "y": {
+                  "fields": [
+                    {
+                      "fieldName": "measure(order_count)",
+                      "displayName": "Orders"
+                    },
+                    {
+                      "fieldName": "measure(return_count)",
+                      "displayName": "Returns"
+                    }
+                  ],
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 6,
+            "y": 8,
+            "width": 6,
+            "height": 4
+          }
+        },
+        {
+          "widget": {
+            "name": "revenue_forecast_ci",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "forecast_monthly",
+                  "fields": [
+                    {
+                      "name": "month_start",
+                      "expression": "`month_start`"
+                    },
+                    {
+                      "name": "measure(revenue)",
+                      "expression": "MEASURE(`revenue`)"
+                    },
+                    {
+                      "name": "measure(revenue_upper)",
+                      "expression": "MEASURE(`revenue_upper`)"
+                    },
+                    {
+                      "name": "measure(revenue_lower)",
+                      "expression": "MEASURE(`revenue_lower`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Revenue Forecast with Confidence Bands"
+              },
+              "version": 3,
+              "widgetType": "line",
+              "encodings": {
+                "x": {
+                  "fieldName": "month_start",
+                  "scale": {
+                    "type": "temporal"
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(revenue)",
+                  "displayName": "Revenue",
+                  "scale": {
+                    "type": "quantitative"
+                  },
+                  "error": {
+                    "type": "absolute",
+                    "upper": {
+                      "fieldName": "measure(revenue_upper)"
+                    },
+                    "lower": {
+                      "fieldName": "measure(revenue_lower)"
+                    }
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 0,
+            "width": 12,
+            "height": 4
+          }
+        },
+        {
+          "widget": {
+            "name": "gp_forecast_ci",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "forecast_monthly",
+                  "fields": [
+                    {
+                      "name": "month_start",
+                      "expression": "`month_start`"
+                    },
+                    {
+                      "name": "measure(gross_profit)",
+                      "expression": "MEASURE(`gross_profit`)"
+                    },
+                    {
+                      "name": "measure(gross_profit_upper)",
+                      "expression": "MEASURE(`gross_profit_upper`)"
+                    },
+                    {
+                      "name": "measure(gross_profit_lower)",
+                      "expression": "MEASURE(`gross_profit_lower`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": {
+                  "value": "Gross Profit Forecast with Confidence Bands",
+                  "fields": []
+                }
+              },
+              "version": 3,
+              "mark": {
+                "lineShape": "linear"
+              },
+              "widgetType": "line",
+              "encodings": {
+                "x": {
+                  "fieldName": "month_start",
+                  "scale": {
+                    "type": "temporal"
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(gross_profit)",
+                  "displayName": "Gross Profit",
+                  "scale": {
+                    "type": "quantitative"
+                  },
+                  "error": {
+                    "type": "absolute",
+                    "upper": {
+                      "fieldName": "measure(gross_profit_upper)"
+                    },
+                    "lower": {
+                      "fieldName": "measure(gross_profit_lower)"
+                    }
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            },
+            "specExtensions": {
+              "widgetBackgroundColor": {
+                "dark": "#2A174B"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 4,
+            "width": 12,
+            "height": 4
+          }
+        }
+      ],
+      "pageType": "PAGE_TYPE_CANVAS",
+      "layoutVersion": "GRID_V1"
+    },
+    {
+      "name": "variance_analysis",
+      "displayName": "Variance Analysis",
+      "layout": [
+        {
+          "widget": {
+            "name": "revenue_variance_bar",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "variance_analysis",
+                  "fields": [
+                    {
+                      "name": "variance_status",
+                      "expression": "`variance_status`"
+                    },
+                    {
+                      "name": "warehouse",
+                      "expression": "`warehouse`"
+                    },
+                    {
+                      "name": "measure(revenue_variance)",
+                      "expression": "MEASURE(`revenue_variance`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Revenue Variance by Warehouse"
+              },
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "warehouse",
+                  "displayName": "warehouse",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(revenue_variance)",
+                  "displayName": "revenue_variance",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "color": {
+                  "fieldName": "variance_status",
+                  "displayName": "variance_status",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 0,
+            "width": 6,
+            "height": 4
+          }
+        },
+        {
+          "widget": {
+            "name": "variance_pct_trend",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "variance_analysis",
+                  "fields": [
+                    {
+                      "name": "monthly(month_start)",
+                      "expression": "DATE_TRUNC(\"MONTH\", `month_start`)"
+                    },
+                    {
+                      "name": "measure(revenue_variance_pct)",
+                      "expression": "MEASURE(`revenue_variance_pct`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": {
+                  "value": "Revenue Variance % Trend",
+                  "fields": []
+                }
+              },
+              "version": 3,
+              "mark": {
+                "lineShape": "smooth"
+              },
+              "widgetType": "line",
+              "encodings": {
+                "x": {
+                  "fieldName": "monthly(month_start)",
+                  "displayName": "Month",
+                  "scale": {
+                    "type": "temporal"
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(revenue_variance_pct)",
+                  "displayName": "revenue_variance_pct",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 6,
+            "y": 0,
+            "width": 6,
+            "height": 4
+          }
+        },
+        {
+          "widget": {
+            "name": "gp_variance_bar",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "variance_analysis",
+                  "fields": [
+                    {
+                      "name": "warehouse",
+                      "expression": "`warehouse`"
+                    },
+                    {
+                      "name": "measure(gross_profit_variance)",
+                      "expression": "MEASURE(`gross_profit_variance`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Gross Profit Variance by Warehouse"
+              },
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "warehouse",
+                  "displayName": "warehouse",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(gross_profit_variance)",
+                  "displayName": "gross_profit_variance",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "color": {
+                  "fieldName": "warehouse",
+                  "displayName": "warehouse",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 6,
+            "y": 4,
+            "width": 6,
+            "height": 4
+          }
+        },
+        {
+          "widget": {
+            "name": "budget_vs_actual_bar",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "variance_analysis",
+                  "fields": [
+                    {
+                      "name": "warehouse",
+                      "expression": "`warehouse`"
+                    },
+                    {
+                      "name": "measure(budget_revenue)",
+                      "expression": "MEASURE(`budget_revenue`)"
+                    },
+                    {
+                      "name": "measure(actual_revenue)",
+                      "expression": "MEASURE(`actual_revenue`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Budget vs Actual Revenue"
+              },
+              "version": 3,
+              "mark": {
+                "layout": "group"
+              },
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "warehouse",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                },
+                "y": {
+                  "fields": [
+                    {
+                      "fieldName": "measure(budget_revenue)",
+                      "displayName": "Budget Revenue"
+                    },
+                    {
+                      "fieldName": "measure(actual_revenue)",
+                      "displayName": "Actual Revenue"
+                    }
+                  ],
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 4,
+            "width": 6,
+            "height": 4
+          }
+        },
+        {
+          "widget": {
+            "name": "variance_summary_table",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "variance_analysis",
+                  "fields": [
+                    {
+                      "name": "warehouse",
+                      "expression": "`warehouse`"
+                    },
+                    {
+                      "name": "month_key",
+                      "expression": "`month_key`"
+                    },
+                    {
+                      "name": "measure(budget_revenue)",
+                      "expression": "MEASURE(`budget_revenue`)"
+                    },
+                    {
+                      "name": "measure(actual_revenue)",
+                      "expression": "MEASURE(`actual_revenue`)"
+                    },
+                    {
+                      "name": "measure(revenue_variance)",
+                      "expression": "MEASURE(`revenue_variance`)"
+                    },
+                    {
+                      "name": "measure(revenue_variance_pct)",
+                      "expression": "MEASURE(`revenue_variance_pct`)"
+                    },
+                    {
+                      "name": "variance_status",
+                      "expression": "`variance_status`"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Variance Summary"
+              },
+              "version": 2,
+              "widgetType": "table",
+              "encodings": {
+                "columns": [
+                  {
+                    "fieldName": "warehouse"
+                  },
+                  {
+                    "fieldName": "month_key"
+                  },
+                  {
+                    "fieldName": "measure(budget_revenue)"
+                  },
+                  {
+                    "fieldName": "measure(actual_revenue)"
+                  },
+                  {
+                    "fieldName": "measure(revenue_variance)"
+                  },
+                  {
+                    "fieldName": "measure(revenue_variance_pct)"
+                  },
+                  {
+                    "fieldName": "variance_status"
+                  }
+                ]
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 8,
+            "width": 12,
+            "height": 6
+          }
+        }
+      ],
+      "pageType": "PAGE_TYPE_CANVAS",
+      "layoutVersion": "GRID_V1"
+    },
+    {
+      "name": "inventory_operations",
+      "displayName": "Inventory Operations",
+      "layout": [
+        {
+          "widget": {
+            "name": "reorder_urgency_pie",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "inventory_forecast",
+                  "fields": [
+                    {
+                      "name": "count(material_id)",
+                      "expression": "COUNT(`material_id`)"
+                    },
+                    {
+                      "name": "reorder_urgency",
+                      "expression": "`reorder_urgency`"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Reorder Urgency Distribution"
+              },
+              "version": 3,
+              "widgetType": "pie",
+              "encodings": {
+                "angle": {
+                  "fieldName": "count(material_id)",
+                  "scale": {
+                    "type": "quantitative"
+                  },
+                  "displayName": "material_id"
+                },
+                "color": {
+                  "fieldName": "reorder_urgency",
+                  "displayName": "reorder_urgency",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 0,
+            "width": 6,
+            "height": 4
+          }
+        },
+        {
+          "widget": {
+            "name": "category_inventory_value",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "inventory_forecast",
+                  "fields": [
+                    {
+                      "name": "category",
+                      "expression": "`category`"
+                    },
+                    {
+                      "name": "measure(inventory_value)",
+                      "expression": "MEASURE(`inventory_value`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Inventory Value by Category"
+              },
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "category",
+                  "displayName": "category",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(inventory_value)",
+                  "displayName": "inventory_value",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "color": {
+                  "fieldName": "category",
+                  "displayName": "category",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 6,
+            "y": 0,
+            "width": 6,
+            "height": 4
+          }
+        },
+        {
+          "widget": {
+            "name": "inventory_status_bar",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "inventory_forecast",
+                  "fields": [
+                    {
+                      "name": "stock_status",
+                      "expression": "`stock_status`"
+                    },
+                    {
+                      "name": "warehouse",
+                      "expression": "`warehouse`"
+                    },
+                    {
+                      "name": "count(material_id)",
+                      "expression": "COUNT(`material_id`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Inventory Status by Warehouse"
+              },
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "warehouse",
+                  "displayName": "warehouse",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                },
+                "y": {
+                  "fieldName": "count(material_id)",
+                  "displayName": "material_id",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "color": {
+                  "fieldName": "stock_status",
+                  "displayName": "stock_status",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 4,
+            "width": 6,
+            "height": 4
+          }
+        },
+        {
+          "widget": {
+            "name": "stock_projection_bar",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "top_items_low_inventory",
+                  "fields": [
+                    {
+                      "name": "material_name",
+                      "expression": "`material_name`"
+                    },
+                    {
+                      "name": "measure(projected_stock_30d)",
+                      "expression": "MEASURE(`projected_stock_30d`)"
+                    },
+                    {
+                      "name": "measure(projected_stock_60d)",
+                      "expression": "MEASURE(`projected_stock_60d`)"
+                    },
+                    {
+                      "name": "measure(projected_stock_90d)",
+                      "expression": "MEASURE(`projected_stock_90d`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Stock Projection (30/60/90 Day)"
+              },
+              "version": 3,
+              "mark": {
+                "layout": "group"
+              },
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "material_name",
+                  "scale": {
+                    "type": "categorical",
+                    "categorySize": {
+                      "type": "number-of-categories",
+                      "number": 20
+                    }
+                  }
+                },
+                "y": {
+                  "fields": [
+                    {
+                      "fieldName": "measure(projected_stock_30d)",
+                      "displayName": "30-Day"
+                    },
+                    {
+                      "fieldName": "measure(projected_stock_60d)",
+                      "displayName": "60-Day"
+                    },
+                    {
+                      "fieldName": "measure(projected_stock_90d)",
+                      "displayName": "90-Day"
+                    }
+                  ],
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 6,
+            "y": 4,
+            "width": 6,
+            "height": 4
+          }
+        },
+        {
+          "widget": {
+            "name": "top_items_table",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "top_items_low_inventory",
+                  "fields": [
+                    {
+                      "name": "material_name",
+                      "expression": "`material_name`"
+                    },
+                    {
+                      "name": "warehouse",
+                      "expression": "`warehouse`"
+                    },
+                    {
+                      "name": "category",
+                      "expression": "`category`"
+                    },
+                    {
+                      "name": "measure(current_stock)",
+                      "expression": "MEASURE(`current_stock`)"
+                    },
+                    {
+                      "name": "measure(days_of_inventory)",
+                      "expression": "MEASURE(`days_of_inventory`)"
+                    },
+                    {
+                      "name": "stock_out_date",
+                      "expression": "`stock_out_date`"
+                    },
+                    {
+                      "name": "reorder_urgency",
+                      "expression": "`reorder_urgency`"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Top 20 Critical Items"
+              },
+              "version": 2,
+              "widgetType": "table",
+              "encodings": {
+                "columns": [
+                  {
+                    "fieldName": "material_name"
+                  },
+                  {
+                    "fieldName": "warehouse"
+                  },
+                  {
+                    "fieldName": "category"
+                  },
+                  {
+                    "fieldName": "measure(current_stock)"
+                  },
+                  {
+                    "fieldName": "measure(days_of_inventory)"
+                  },
+                  {
+                    "fieldName": "stock_out_date"
+                  },
+                  {
+                    "fieldName": "reorder_urgency"
+                  }
+                ]
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 8,
+            "width": 6,
+            "height": 4
+          }
+        },
+        {
+          "widget": {
+            "name": "warehouse_inventory_summary",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "inventory_forecast",
+                  "fields": [
+                    {
+                      "name": "warehouse",
+                      "expression": "`warehouse`"
+                    },
+                    {
+                      "name": "count(material_id)",
+                      "expression": "COUNT(`material_id`)"
+                    },
+                    {
+                      "name": "measure(inventory_value)",
+                      "expression": "MEASURE(`inventory_value`)"
+                    },
+                    {
+                      "name": "measure(days_of_inventory)",
+                      "expression": "MEASURE(`days_of_inventory`)"
+                    },
+                    {
+                      "name": "measure(current_stock)",
+                      "expression": "MEASURE(`current_stock`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Warehouse Inventory Summary"
+              },
+              "version": 2,
+              "widgetType": "table",
+              "encodings": {
+                "columns": [
+                  {
+                    "fieldName": "warehouse"
+                  },
+                  {
+                    "fieldName": "count(material_id)"
+                  },
+                  {
+                    "fieldName": "measure(inventory_value)"
+                  },
+                  {
+                    "fieldName": "measure(days_of_inventory)"
+                  },
+                  {
+                    "fieldName": "measure(current_stock)"
+                  }
+                ]
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 6,
+            "y": 8,
+            "width": 6,
+            "height": 4
+          }
+        }
+      ],
+      "pageType": "PAGE_TYPE_CANVAS",
+      "layoutVersion": "GRID_V1"
+    }
+  ],
+  "uiSettings": {
+    "theme": {
+      "widgetHeaderAlignment": "ALIGNMENT_UNSPECIFIED"
+    },
+    "applyModeEnabled": false
+  }
+}
